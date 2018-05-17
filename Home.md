@@ -1,4 +1,4 @@
-#About
+# About
 Shall be an easy to use ditaa editor.
 
 # Plan
